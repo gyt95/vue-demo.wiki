@@ -1,5 +1,9 @@
 Welcome to the vue-demo wiki!
 https://blog.csdn.net/yihanzhi/article/details/74200618  
+
+  
+技巧：https://juejin.im/post/5adc99f56fb9a07abd0d3ee7#heading-3  
+  
   
   
 重点是非父子组件通信 https://blog.csdn.net/mr_fzz/article/details/54636833
